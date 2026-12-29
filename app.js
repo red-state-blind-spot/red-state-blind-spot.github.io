@@ -193,7 +193,20 @@
       map.fitBounds(L.latLngBounds(points), { paddingTopLeft: [30, 30], paddingBottomRight: [30, 30 + covered], maxZoom: 9 });
     }
     // A state keeps the sheet low so its dots stay visible; a single place opens it.
-    if (mobile.matches) setSheet(sel && sel.type === "place" ? "open" : "");
+    if (mobile.matches) {
+      setSheet(sel && sel.type === "place" ? "open" : "");
+      if (sel && sel.type === "place" && state.markers[sel.key]) keepAboveSheet(state.markers[sel.key].getLatLng());
+    }
+  }
+
+  // On a phone the open list covers most of the map, so once it has slid up,
+  // move the map until the chosen place sits in the middle of the strip still showing.
+  function keepAboveSheet(latlng) {
+    setTimeout(function () {
+      var size = map.getSize(), shown = Math.max(40, size.y - panel.offsetHeight);
+      var at = map.latLngToContainerPoint(latlng);
+      map.panBy([at.x - size.x / 2, at.y - shown / 2]);
+    }, 260);
   }
 
   // ---------- controls ----------
