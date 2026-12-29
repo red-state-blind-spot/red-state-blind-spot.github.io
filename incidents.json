@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:32:11+00:00",
+ "generated_at": "2026-12-29T13:26:21+00:00",
  "incidents": [
   {
    "date": "2026-12-25",
@@ -183,6 +183,31 @@
     {
      "text": "Two men shot dead in Memphis, Tennessee on Christmas Eve.\n\nPolice are searching for a suspect in the East Brooks Road shooting.\n\nDec 24, 2026",
      "posted_at": "2026-12-28T23:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "city": "Chickasha",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 35.053,
+   "lng": -97.936,
+   "title": "19-year-old critically wounded in Oklahoma shooting",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://okcfox.com/news/local/osbi-man-arrested-after-19-year-old-shot-in-chickasha",
+     "source": "okcfox.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "19-year-old critically wounded in Oklahoma shooting\n\nA suspect was arrested on an assault with a dangerous weapon complaint.\n\nChickasha, Oklahoma\nDec 24, 2026",
+     "posted_at": "2026-12-29T08:07:00-05:00"
     }
    ]
   },
