@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Red State Blind Spot: incident map</title>
+<meta name="description" content="A map of violent incidents posted by Red State Blind Spot, with date and keyword filters.">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <h1>Red State Blind Spot <span>incident map</span></h1>
+  <form class="filters" id="filters" role="search" onsubmit="return false">
+    <label class="search">
+      <span class="sr">Search</span>
+      <input id="q" type="search" placeholder="Search city, state or keyword" autocomplete="off">
+    </label>
+    <label><span>From</span><input id="from" type="date"></label>
+    <label><span>To</span><input id="to" type="date"></label>
+    <button id="reset" type="button">Reset</button>
+  </form>
+</header>
+<main class="layout">
+  <div id="map" aria-label="Map of incidents"></div>
+  <aside id="panel" class="panel" aria-live="polite">
+    <button id="handle" class="handle" type="button" aria-label="Show or hide the list"><span></span></button>
+    <div id="panel-body" class="panel-body"></div>
+  </aside>
+</main>
+<script src="vendor/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

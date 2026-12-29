@@ -1,0 +1,1921 @@
+{
+ "generated_at": "2026-12-29T12:30:11+00:00",
+ "incidents": [
+  {
+   "date": "2026-12-25",
+   "city": "Charleston",
+   "state": "WV",
+   "state_name": "West Virginia",
+   "lat": 38.35,
+   "lng": -81.633,
+   "title": "Man fatally shot after forcing way into Charleston, West Virginia home",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://wchsnetwork.com/2026/12/25/no-charges-filed-following-home-invasion-shooting-death-in-charleston/",
+     "source": "wchsnetwork.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man fatally shot after forcing way into Charleston, West Virginia home\n\nPolice say he knew a resident and fought a man there. No charges filed.\n\nDec 25, 2026",
+     "posted_at": "2026-12-29T05:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "city": "Tampa",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 27.951,
+   "lng": -82.457,
+   "title": "Two men dead at Sanford Court complex",
+   "summary": "Hillsborough deputies investigating a reported shooting as homicide. One man died at the scene and one at hospital. Individual roles unresolved.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WWSB",
+     "label": "Two men dead at Sanford Court complex",
+     "url": "https://www.mysuncoast.com/2026/12/26/two-men-dead-after-reported-shooting-tampa-apartment-complex/"
+    },
+    {
+     "source": "Hillsborough County Sheriff’s Office",
+     "label": "Case details",
+     "url": "https://teamhcso.com/News/PressRelease/73d2c903-5e0b-405f-859b-d87b4e674bf1/en-US"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Two men dead after reported shooting at Tampa, Florida apartment complex.\n\nThe sheriff’s office is investigating. No suspect has been named.\n\nDec 25, 2026",
+     "posted_at": "2026-12-28T15:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "city": "Southwest Miami-Dade",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 25.61,
+   "lng": -80.38,
+   "title": "Man critically wounded in southwest Miami-Dade",
+   "summary": "Sheriff says a dispute escalated and a man shot the other in the abdomen. No charge confirmed. Approximate area marker, municipality unconfirmed.",
+   "motive": "Undisclosed",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "source": "NBC 6 South Florida",
+     "label": "Man critically wounded in southwest Miami-Dade",
+     "url": "https://www.nbcmiami.com/news/local/fight-ends-in-shooting-in-sw-miami-dade-1critically-hurt/3904366/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man critically wounded in southwest Miami-Dade, Florida shooting.\n\nHe was shot in the abdomen on Christmas Day. The shooter was taken into custody.\n\nDec 25, 2026",
+     "posted_at": "2026-12-28T13:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "city": "North Little Rock",
+   "state": "AR",
+   "state_name": "Arkansas",
+   "lat": 34.7695,
+   "lng": -92.2671,
+   "title": "Six shot at Pine Crossing",
+   "summary": "Police found three adults in the parking lot and three had already gone to hospital. Detectives interviewing people of interest. No arrests announced.",
+   "motive": "Undisclosed",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "source": "Arkansas Radio",
+     "label": "Six shot at Pine Crossing",
+     "url": "https://arkansasradio.com/2026/12/north-little-rock-christmas-day-shooting-six-injured/"
+    },
+    {
+     "source": "Hoodline",
+     "label": "Case details",
+     "url": "https://hoodline.com/2026/12/six-shot-christmas-morning-at-north-little-rock-apartment-complex-one-critical/"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.yahoo.com/news/articles/neighbors-argument-led-nlr-apartment-002951840.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Six people shot at apartment complex in North Little Rock, Arkansas.\n\nOne was in critical condition and five stable. Police have announced no arrests.\n\nDec 25, 2026",
+     "posted_at": "2026-12-28T11:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Four wounded in Whitehaven",
+   "summary": "Police linked Winchester, Shady Birch and Hermitage scenes. Police suspect three wounded people were involved in causing the shooting. No charges confirmed.",
+   "motive": "Undisclosed",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "source": "Action News 5",
+     "label": "Four wounded in Whitehaven",
+     "url": "https://www.actionnews5.com/2026/12/24/4-injured-separate-whitehaven-shootings/"
+    },
+    {
+     "source": "KWAM",
+     "label": "Case details",
+     "url": "https://mighty990.com/whitehaven-shootings-christmas-eve-6-shot-2-dead/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Four wounded in Memphis, Tennessee shootings, one critically.\n\nPolice detained three of the wounded, whom they believe were responsible.\n\nDec 24, 2026",
+     "posted_at": "2026-12-29T01:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Two killed on East Brooks Road",
+   "summary": "Police found two men shot on East Brooks Road. Investigation ongoing, no arrest reported.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "KWAM",
+     "label": "Two killed on East Brooks Road",
+     "url": "https://mighty990.com/whitehaven-shooting-east-brooks-road-christmas-eve/"
+    },
+    {
+     "source": "KWAM",
+     "label": "Case details",
+     "url": "https://mighty990.com/whitehaven-shootings-christmas-eve-6-shot-2-dead/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Two men shot dead in Memphis, Tennessee on Christmas Eve.\n\nPolice are searching for a suspect in the East Brooks Road shooting.\n\nDec 24, 2026",
+     "posted_at": "2026-12-28T23:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "city": "Jackson",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 32.2988,
+   "lng": -90.1848,
+   "title": "McDowell Road gas station shooting",
+   "summary": "Police corrected location from barbershop to gas station. Three men allegedly tried to rob two men and gunfire was exchanged. No arrests announced.",
+   "motive": "Attempted robbery alleged by Jackson police",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "source": "WLBT via WTVA",
+     "label": "McDowell Road gas station shooting",
+     "url": "https://www.wtva.com/2026/12/25/3-people-injured-shooting-during-attempted-robbery-jackson-barbershop/"
+    },
+    {
+     "source": "WLBT",
+     "label": "Case details",
+     "url": "https://www.wlbt.com/2026/12/25/three-people-injured-shooting-during-attempted-robbery-jackson-barbershop/?outputType=amp"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Three shot during alleged robbery attempt in Jackson, Mississippi.\n\nOne suspect was in critical condition. No arrests have been reported.\n\nDec 24, 2026",
+     "posted_at": "2026-12-28T21:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "city": "Boise",
+   "state": "ID",
+   "state_name": "Idaho",
+   "lat": 43.615,
+   "lng": -116.202,
+   "title": "Alleged intruder fatally shot after child attacked in Boise, Idaho home",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://idahonews.com/news/local/man-fatally-shoots-intruder-after-child-attacked-inside-boise-home-police-say",
+     "source": "idahonews.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Alleged intruder fatally shot after child attacked in Boise, Idaho home\n\nThe child was not injured, police say. No charges have been filed.\n\nDec 24, 2026",
+     "posted_at": "2026-12-29T07:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "city": "Ormond Beach",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 29.286,
+   "lng": -81.056,
+   "title": "Fatal double stabbing near county line",
+   "summary": "Flagler deputies are investigating a double stabbing near Hunters Ridge Boulevard. No arrest announced.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WFTV",
+     "label": "Fatal double stabbing near county line",
+     "url": "https://cmg-cmg-tv-10070-prod.web.arc-cdn.net/news/local/one-dead-another-injured-double-stabbing-near-flagler-volusia-county-line/QUP6IAKNGZHJ3KPLTQ37PSIF6U/"
+    },
+    {
+     "source": "AskFlagler",
+     "label": "Case details",
+     "url": "https://askflagler.com/1-dead-1-hospitalized-in-ormond-beach-stabbing/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "One dead in double stabbing in Ormond Beach, Florida.\n\nA second victim is expected to recover. No arrest has been announced.\n\nDec 24, 2026",
+     "posted_at": "2026-12-28T19:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "city": "Orlando",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 28.54,
+   "lng": -81.38,
+   "title": "Child critically hurt on Conley Street",
+   "summary": "Police say a minor was shot multiple times. A 34-year-old man was arrested and charged with attempted first-degree murder.",
+   "motive": "Undisclosed",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "source": "WFTV",
+     "label": "Child critically hurt on Conley Street",
+     "url": "https://cmg-cmg-tv-10070-prod.cdn.arcpublishing.com/news/local/suspect-juvenile-victim-shooting-orlando-arrested-charged-police-say/22KT7X3EJ5FOJKN4QBUR7OL45Q/"
+    },
+    {
+     "source": "Firsthand Wire",
+     "label": "Case details",
+     "url": "https://firsthandwire.com/story/2026/12/25/orlando-police-arrest-suspect-in-christmas-eve-shooting-that-critically/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Child critically wounded in Orlando, Florida shooting.\n\nA 34-year-old man is charged with attempted first-degree murder.\n\nDec 24, 2026",
+     "posted_at": "2026-12-28T17:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "state_name": "South Dakota",
+   "lat": 43.55,
+   "lng": -96.73,
+   "title": "South Second Avenue stabbing",
+   "summary": "Police arrested a suspect in Watertown. Charged with second-degree murder and transferred to Minnehaha County jail on $500,000 cash bond per KELO. Police described the attack as nonrandom.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "Dakota News Now",
+     "label": "South Second Avenue stabbing",
+     "url": "https://www.dakotanewsnow.com/2026/12/24/sioux-falls-police-arrest-suspect-fatal-stabbing-identify-victim/"
+    },
+    {
+     "source": "KELO via AOL",
+     "label": "Case details",
+     "url": "https://www.aol.com/articles/sfpd-investigating-early-morning-homicide-154437000.html"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man stabbed to death in Sioux Falls, South Dakota.\n\nA 25-year-old man died at the scene. A 33-year-old man is charged with second-degree murder.\n\nDec 23, 2026",
+     "posted_at": "2026-12-29T03:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "city": "Jackson",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 32.2988,
+   "lng": -90.1848,
+   "title": "Mississippi senior gunned down just four days before Christmas.",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.wlbt.com/2026/12/24/second-suspect-azalea-drive-homicide-turns-himself-police/",
+     "source": "wlbt.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Mississippi senior gunned down just four days before Christmas.\n\nTwo men face capital murder charges in the death of a 67-year-old man in Jackson.\n\nDec 21, 2026",
+     "posted_at": "2026-12-27T21:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "city": "Nashville",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 36.163,
+   "lng": -86.782,
+   "title": "Antioch birthday party stabbing",
+   "summary": "Police allege stabbing during fight. Detectives detained a suspect. Murder and attempted murder charges, $400,000 bond.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide",
+    "violent"
+   ],
+   "sources": [
+    {
+     "label": "Man Charged with Murder and Attempted Murder for Stabbing Two Brothers Sunday Morning | Nashville.gov",
+     "source": "Metro Nashville Police",
+     "url": "https://www.nashville.gov/departments/police/news/man-charged-murder-and-attempted-murder-stabbing-two-brothers-sunday-morning"
+    },
+    {
+     "label": "Man charged in deadly stabbing in Metro Nashville",
+     "source": "WSMV",
+     "url": "https://www.wsmv.com/2026/12/21/man-accused-stabbing-2-men-killing-1-who-went-nashville-party-with-estranged-wife/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "One brother killed, another wounded in Nashville, Tennessee stabbing.\n\nA 22-year-old man was fatally stabbed. His brother is expected to survive.\n\nDec 20, 2026",
+     "posted_at": "2026-12-27T19:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Hunters Way Drive shooting",
+   "summary": "Police investigating four shootings in one incident. Updated account lists one critical victim after a second was reclassified. No arrest verified.",
+   "motive": "Police preliminarily described domestic circumstances. Exact relationship and motive unknown.",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "label": "Four shot, including juvenile, on Hunters Way Drive in Hickory Hill (38115); police seek armed suspect – Memphis Report",
+     "source": "Memphis Report",
+     "url": "https://memphisreport.com/2026/12/21/four-shot-hunters-way-drive-hickory-hill-38115-police-seek-suspect-dec-2026/"
+    },
+    {
+     "label": "Four injured, suspect on the run after Memphis mass shooting",
+     "source": "Action News 5",
+     "url": "https://www.actionnews5.com/2026/12/21/four-injured-suspect-run-after-memphis-mass-shooting/"
+    },
+    {
+     "label": "Memphis police seek suspect after shooting injures 4 - Memphis Local, Sports, Business & Food News | Daily Memphian",
+     "source": "Daily Memphian",
+     "url": "https://thememphianprod.azurewebsites.net/section/metropublic-safety/article/69645/memphis-suspect-still-at-large"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Four shot, including a boy, in Memphis, Tennessee.\n\nOne person was taken to a hospital in critical condition after the Hunters Way Drive shooting.\n\nDec 20, 2026",
+     "posted_at": "2026-12-28T09:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "city": "Dyersburg",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 36.034,
+   "lng": -89.385,
+   "title": "Colonial Inn homicide investigation",
+   "summary": "Police opened a homicide investigation after a man died at hospital from an apparent gunshot wound. No arrest confirmed. Intent under investigation.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Man dies after shooting at Dyersburg motel, police launch homicide investigation",
+     "source": "Action News 5",
+     "url": "https://www.actionnews5.com/2026/12/21/man-dies-after-shooting-dyersburg-motel-police-launch-homicide-investigation/"
+    },
+    {
+     "label": "West Kentucky Star - News",
+     "source": "West Kentucky Star",
+     "url": "https://www.westkentuckystar.com/News/Local-Regional/Investigation-underway-in-west-Tennessee-homicide"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Tennessee man found shot in motel room dies. Suspect charged.\n\nA 48-year-old man died in Dyersburg. A 50-year-old man faces a first-degree murder charge.\n\nDec 20, 2026",
+     "posted_at": "2026-12-28T03:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "city": "Tulsa",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 36.154,
+   "lng": -95.993,
+   "title": "Double shooting near party • 2026-057407",
+   "summary": "Police investigating two shooting deaths near 15th and Delaware. Both died after hospital transport. No arrest verified.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Midtown double homicide tied to short-term rental home party",
+     "source": "Public Radio Tulsa",
+     "url": "https://www.publicradiotulsa.org/2026-12-21/midtown-double-homicide-tied-to-short-term-rental-home-party"
+    },
+    {
+     "label": "Tulsa police identify victims of double homicide amid violent December, Oklahoma, Tulsa Beloud",
+     "source": "Beloud",
+     "url": "https://www.beloud.com/news/153623056/Oklahoma/Tulsa/Tulsa-police-identify-victims-of-double-homicide-amid-violent-December"
+    },
+    {
+     "label": "CRIME at 1500 BLOCK OF S DELAWARE PL | CrimeLocal Your Source for Local Crime News",
+     "source": "CrimeLocal",
+     "url": "https://www.crimelocal.com/crime/300390457-1567cc2d72b19c0c0a929743097da1ed"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.kjrh.com/news/local-news/tulsa-police-identify-victims-of-double-homicide-amid-violent-december",
+     "source": "kjrh.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Two young men gunned down near a party in Tulsa, Oklahoma, just days before Christmas.\n\nThe victims were 24 and 28. Police are asking for tips.\n\nDec 20, 2026",
+     "posted_at": "2026-12-27T09:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "city": "Genesee",
+   "state": "ID",
+   "state_name": "Idaho",
+   "lat": 46.55,
+   "lng": -116.925,
+   "title": "Oak Street fatal stabbing",
+   "summary": "Sheriff reports a resident warned someone reportedly trying to enter. Deputies found the person fatally stabbed. Investigation open, attacker and custody status unconfirmed.",
+   "motive": "Possible defense of home per reported warning, no finding.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "One Dead Following Reported Attempted Home Intrusion in Genesee | Dailyfly News",
+     "source": "Dailyfly",
+     "url": "https://www.dailyfly.com/2026/12/21/one-dead-following-reported-attempted-home-intrusion-in-genesee/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-20",
+   "city": "Miami",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 25.762,
+   "lng": -80.192,
+   "title": "Overtown fatal shooting",
+   "summary": "Family reported the victim was walking home from work when shot in the head. Police confirmed death after transport. Investigation ongoing, intent and charges unconfirmed.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Publix worker in his 20s fatally shot in the head near his Miami home, brother says - CBS Miami",
+     "source": "CBS Miami",
+     "url": "https://www.cbsnews.com/miami/news/downtown-miami-fatal-shooting-man-shot-head/"
+    },
+    {
+     "label": "Family mourns man shot to death in Miami: ‘We knew something was wrong’ – NBC 6 South Florida",
+     "source": "NBC 6",
+     "url": "https://www.nbcmiami.com/news/local/man-dies-after-being-shot-in-head-in-miami-officials-say/3903070/"
+    },
+    {
+     "label": "Investigation continues after man shot dead in Miami's Overtown area",
+     "source": "Local 10",
+     "url": "https://www.local10.com/video/news/local/2026/12/21/investigation-continues-after-man-shot-dead-in-miamis-overtown-area/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "A family is in mourning after a 27-year-old man was gunned down in Miami.",
+     "posted_at": "2026-12-25T17:17:56+00:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Hickory View Place shooting",
+   "summary": "Police report a man critically injured and two suspects who fled. Investigation open. Three noncritical crash injuries excluded.",
+   "motive": "Undisclosed",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "source": "WBBJ / WMC",
+     "label": "Suspects on the run after Memphis shooting leads to crash, police say",
+     "url": "https://www.wbbjtv.com/2026/12/20/suspects-run-after-memphis-shooting-leads-crash-police-say/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-19",
+   "city": "Florence",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 32.153,
+   "lng": -90.132,
+   "title": "Terry Lane shooting • victim identified",
+   "summary": "The coroner identified the victim. The sheriff described him as the current partner of the accused man’s former girlfriend. The accused was arrested and charged with murder.",
+   "motive": "Sheriff reported an altercation during child pickup. Motive undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Man dead, 11-year-old injured after shooting in Florence, sheriff says",
+     "source": "WTVA / WLBT",
+     "url": "https://www.wtva.com/2026/12/20/man-dead-11-year-old-injured-after-shooting-florence-sheriff-says/"
+    },
+    {
+     "label": "Man charged with murder after Rankin County shooting leaves 1 dead, child injured - SuperTalk Mississippi",
+     "source": "SuperTalk Mississippi",
+     "url": "https://www.supertalk.fm/man-charged-with-murder-after-rankin-county-shooting-leaves-1-dead-child-injured/"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.wlbt.com/2026/12/20/man-dead-11-year-old-girl-injured-after-shooting-florence/",
+     "source": "wlbt.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "11-year-old girl wounded, man killed in Mississippi shooting.\n\nAuthorities say a confrontation between two men led to the shooting near Florence. A 42-year-old man was killed.\n\nDec 19, 2026",
+     "posted_at": "2026-12-27T17:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "city": "Dayton",
+   "state": "KY",
+   "state_name": "Kentucky",
+   "lat": 39.113,
+   "lng": -84.473,
+   "title": "Fourth Avenue shooting • arraignment",
+   "summary": "WLWT reports Dec 21 arraignment on murder and domestic violence charges and $500,000 bond. Release unverified.",
+   "motive": "Witness reported an argument to police. Motive undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Woman shot to death by brother after argument in Dayton - WHIO TV 7 and WHIO Radio",
+     "source": "WHIO",
+     "url": "https://cmg-cmg-tv-10040-prod.cdn.arcpublishing.com/news/local/69-year-old-woman-dead-after-reportedly-arguing-with-brother/O4MXQLFF2RC5PKV57K4UNLWKME/"
+    },
+    {
+     "label": "Bond set for Northern Kentucky man accused of shooting, killing sister",
+     "source": "WLWT",
+     "url": "https://www.wlwt.com/article/dayton-kentucky-man-shoots-sister-charged-arraignment-bond/74762168"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Kentucky Gold Star mother shot dead days before Christmas.\n\nNeighbors in Dayton remember the 69-year-old victim as someone who gave away more than she had.\n\nDec 19, 2026",
+     "posted_at": "2026-12-27T23:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "city": "St. Petersburg",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 27.768,
+   "lng": -82.64,
+   "title": "16th Street South • 2026-041133",
+   "summary": "Police said an argument escalated into gunfire at a club. Search for suspect ongoing in release.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide",
+    "violent"
+   ],
+   "sources": [
+    {
+     "label": "News Release",
+     "source": "St. Petersburg Police",
+     "url": "https://police.stpete.org/2026/december/19/shootingInvestigation-1502-16StS.html"
+    },
+    {
+     "label": "2 men dead, 1 man critical after shooting near St. Petersburg hair salon - WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale",
+     "source": "WSVN",
+     "url": "https://wsvn.com/news/local/florida/st-petersburg-shooting-two-dead/"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.fox13news.com/news/st-petersburg-club-shooting-dead-injured",
+     "source": "fox13news.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Florida nightclub shooting leaves 2 dead and one fighting for his life in St. Petersburg\n\nAll three victims were in their 30s. Police are searching for a suspect.\n\n📍 St. Petersburg, Florida\n📅 December 19, 2026",
+     "posted_at": "2026-12-25T17:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "city": "Grand Forks",
+   "state": "ND",
+   "state_name": "North Dakota",
+   "lat": 47.925,
+   "lng": -97.033,
+   "title": "Dyke Avenue shooting",
+   "summary": "The victim died at the ER. Deputies arrested a suspect, booked on a murder charge. Investigation continues.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "Valley News Live",
+     "label": "Dyke Avenue shooting",
+     "url": "https://www.valleynewslive.com/2026/12/18/grand-forks-police-identify-man-killed-friday-shooting/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-18",
+   "city": "Louisville",
+   "state": "KY",
+   "state_name": "Kentucky",
+   "lat": 38.253,
+   "lng": -85.758,
+   "title": "Portland shooting",
+   "summary": "Fatal North 26th Street shooting under police investigation.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WLKY",
+     "label": "Portland shooting",
+     "url": "https://www.wlky.com/article/lmpd-investigation-boy-killed-portland-shooting/74749868"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Teen gunned down in Louisville, Kentucky, a week before Christmas.\n\nPolice found the 17-year-old wounded in the Portland neighborhood just before midnight. He died at the hospital.\n\nDec 18, 2026",
+     "posted_at": "2026-12-28T01:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "city": "Fort Walton Beach",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 30.42,
+   "lng": -86.617,
+   "title": "Double homicide",
+   "summary": "Two men died. Police investigating both deaths. FDLE investigating separate officer shooting during pursuit.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WALA",
+     "label": "Double homicide",
+     "url": "https://www.fox10tv.com/2026/12/19/double-homicide-under-investigation-northwest-florida/"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.fox10tv.com/2026/12/23/police-identify-suspects-after-2-men-killed-fort-walton-beach-shooting-1-remains-large/",
+     "source": "fox10tv.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Two men killed at Florida apartment complex.\n\nPolice say neither suspect appeared to know the 48-year-old victim. A 59-year-old man also died.\n\nDec 18, 2026",
+     "posted_at": "2026-12-27T13:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "city": "Birmingham",
+   "state": "AL",
+   "state_name": "Alabama",
+   "lat": 33.519,
+   "lng": -86.81,
+   "title": "14th Avenue North shooting • victim identified",
+   "summary": "The coroner identified the victim after reported shooting assault. Police reported custody. Arrest and charges unverified.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Coroner identifies man killed in north Birmingham shooting; suspect in custody - The Trussville Tribune",
+     "source": "Trussville Tribune",
+     "url": "https://www.trussvilletribune.com/2026/12/21/coroner-identifies-man-killed-in-north-birmingham-shooting-suspect-in-custody/"
+    },
+    {
+     "label": "Police: Suspect in custody after man shot, killed in Birmingham",
+     "source": "WBRC",
+     "url": "https://www.wbrc.com/2026/12/19/police-suspect-custody-after-man-shot-killed-birmingham/"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.wvtm13.com/article/alabama-felony-murder-robbery-charges/74784922",
+     "source": "wvtm13.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "One person dead after a shooting in Birmingham, Alabama.\n\nDec 18, 2026",
+     "posted_at": "2026-12-28T07:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Fox Meadows aggravated assault",
+   "summary": "Police say a man fired into a parked vehicle on South Mendenhall. Companion unharmed. Suspect sought.",
+   "motive": "Undisclosed",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "source": "AOL",
+     "label": "Fox Meadows aggravated assault",
+     "url": "https://www.aol.com/articles/woman-shot-several-times-mendenhall-150914000.html"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-17",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 35.4676,
+   "lng": -97.5164,
+   "title": "Willow Cliff Road • three arrests",
+   "summary": "Police reported a fight and shooting. Murder and conspiracy booking complaints pending prosecutor decision. Second injury severity unknown.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "3 teenagers arrested for apartment complex killing in NW OKC",
+     "source": "Oklahoma City Free Press",
+     "url": "https://freepressokc.com/3-teenagers-arrested-for-apartment-complex-killing-in-nw-okc/"
+    },
+    {
+     "label": "Three teens arrested after Oklahoma City shooting death | On the record",
+     "source": "On the Record",
+     "url": "https://otrecord.news/news/three-teens-arrested-after-oklahoma-city-shooting-death-2241954/"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Three arrested after deadly apartment shooting in Oklahoma City, Oklahoma.\n\nA 21-year-old man died. Police arrested the three on felony murder and conspiracy complaints.\n\nDec 17, 2026",
+     "posted_at": "2026-12-27T15:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "city": "Florence",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 32.153,
+   "lng": -90.132,
+   "title": "Seventh Day Road shooting",
+   "summary": "Sheriff reported both arrested in Warren County and suspected weapon recovered. Held without bond pending Dec 21 hearing. Outcome unverified.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WLBT",
+     "label": "Two suspects in Rankin County killing captured in Warren County",
+     "url": "https://www.wlbt.com/2026/12/19/two-suspects-rankin-county-killing-captured-warren-county/"
+    },
+    {
+     "source": "Darkhorse Press",
+     "label": "Two arrested in Warren County after fatal Florence-area shooting - Darkhorse Press",
+     "url": "https://darkhorsepressnow.com/news/2026-12-18/two-arrested-in-warren-county-after-fatal-florence-area-shooting/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-17",
+   "city": "Dania Beach",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 26.052,
+   "lng": -80.144,
+   "title": "Woman fatally shot in Dania Beach",
+   "summary": "Broward deputies said the suspected shooter fled and was found dead nearby. Cause of that death undisclosed. Only the woman counted. Homicide investigation open.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Woman fatally shot in Dania Beach",
+     "source": "CBS Miami",
+     "url": "https://www.cbsnews.com/miami/news/dania-beach-fatal-shooting-investigation-december-17-2026/"
+    },
+    {
+     "label": "Woman fatally shot in Dania Beach",
+     "source": "Boca Post",
+     "url": "https://bocapost.com/dania-beach-news/woman-killed-in-dania-beach-shooting-bso-homicide-detectives-investigating/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-16",
+   "city": "Devils Lake",
+   "state": "ND",
+   "state_name": "North Dakota",
+   "lat": 48.112,
+   "lng": -98.865,
+   "title": "Fatal stabbing during an altercation",
+   "summary": "Police say a man died after a chest stabbing. The accused was arrested and charged with murder, child abuse and domestic violence. Bond hearing scheduled Dec. 21.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Fatal stabbing during an altercation",
+     "source": "Devils Lake Daily Journal",
+     "url": "https://www.devilslakejournal.com/news/16236/woman-facing-charges-that-include-murder-and-assault-following-domestic-incident/"
+    },
+    {
+     "label": "Fatal stabbing during an altercation",
+     "source": "Valley News Live",
+     "url": "https://www.valleynewslive.com/2026/12/17/court-docs-woman-charged-with-murder-was-holding-infant-during-altercation-devils-lake-stabbing/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-16",
+   "city": "Moss Point",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 30.412,
+   "lng": -88.534,
+   "title": "General McArthur Street shooting",
+   "summary": "The victim died in hospital. Police investigating, Crime Stoppers seeking tips.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WLOX",
+     "label": "General McArthur Street shooting",
+     "url": "https://www.wlox.com/2026/12/17/police-investigating-moss-point-shooting-that-killed-one-chief-says/"
+    },
+    {
+     "source": "Mississippi News Group",
+     "label": "Homicide tip request",
+     "url": "https://msnewsgroup.com/crime/moss-point-police-investigate-fatal-shooting-crime-stoppers-seeks-tips/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-16",
+   "city": "Lexington",
+   "state": "KY",
+   "state_name": "Kentucky",
+   "lat": 38.04,
+   "lng": -84.504,
+   "title": "Teen driver fatally shot",
+   "summary": "Police found the wounded driver after a crash at Polo Club Boulevard. The driver died. Police arrested a juvenile charged with murder and evidence tampering.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Teen driver fatally shot",
+     "source": "WKYT",
+     "url": "https://www.wkyt.com/2026/12/18/teen-victim-dies-after-lexington-shooting-14-year-old-arrested/"
+    },
+    {
+     "label": "Teen driver fatally shot",
+     "source": "LEX 18",
+     "url": "https://www.lex18.com/news/covering-kentucky/14-year-old-charged-in-wednesday-night-shooting-that-left-another-teen-dead"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Teen driver gunned down in Lexington, Kentucky.\n\nPolice responding to a crash found a 17-year-old driver with a gunshot wound. He later died.\n\nDec 16, 2026",
+     "posted_at": "2026-12-27T11:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "city": "Sioux Falls",
+   "state": "SD",
+   "state_name": "South Dakota",
+   "lat": 43.55,
+   "lng": -96.73,
+   "title": "Fatal stabbing after fight",
+   "summary": "Coroner ruled homicide. Police say fight moved outside. Arrested Dec 17 on second-degree murder, manslaughter, assault and minor alcohol possession counts. Reported bond $250,000.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "Dakota News Now",
+     "label": "Man, 27, killed in Sioux Falls stabbing, 18-year-old arrested on murder charge",
+     "url": "https://www.dakotanewsnow.com/2026/12/18/man-27-killed-sioux-falls-stabbing-18-year-old-arrested-murder-charge/?outputType=amp"
+    },
+    {
+     "source": "KELO via AOL",
+     "label": "Court docs: SF homicide victim, suspect tied to gang - AOL",
+     "url": "https://www.aol.com/articles/court-docs-sf-homicide-victim-002348000.html"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-14",
+   "city": "Hartford",
+   "state": "KY",
+   "state_name": "Kentucky",
+   "lat": 37.4512,
+   "lng": -86.9092,
+   "title": "Father identified in fatal shooting",
+   "summary": "Authorities allege the 19-year-old son shot his father at home. Arrested and held pending extradition as of Dec. 15. Murder charge reported.",
+   "motive": "Sheriff reports an earlier argument. Motive undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WFIE",
+     "label": "Ohio County sheriff shares new details in shooting death",
+     "url": "https://www.14news.com/2026/12/16/ohio-county-sheriff-shares-new-details-shooting-death/"
+    },
+    {
+     "source": "WBIW",
+     "label": "Kentucky teen arrested in Indiana following two-state pursuit in fatal shooting of father | WBIW",
+     "url": "https://www.wbiw.com/2026/12/15/kentucky-teen-arrested-in-indiana-following-two-state-pursuit-in-fatal-shooting-of-father/"
+    },
+    {
+     "source": "Indiana State Police via Forth",
+     "label": "Murder Suspect Arrested Following Pursuit Through Two States | Indiana State Police | Forth",
+     "url": "https://www.forth.news/lists/insp/Ci2oFdiPWVXNAn4TgaiSa"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-14",
+   "city": "Mobile",
+   "state": "AL",
+   "state_name": "Alabama",
+   "lat": 30.695,
+   "lng": -88.04,
+   "title": "Fatal Walgreens shooting",
+   "summary": "Police report an altercation and shooting inside and outside the store. The accused pleaded not guilty to murder Dec. 16. Bond set at $400,000. Preliminary hearing Jan. 28.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Fatal Walgreens shooting",
+     "source": "Mobile Police Department",
+     "url": "https://www.mobilepd.org/airport-boulevard-walgreens-homicide-investigation/"
+    },
+    {
+     "label": "Fatal Walgreens shooting",
+     "source": "FOX10",
+     "url": "https://www.fox10tv.com/2026/12/16/walgreens-shooting-suspect-pleads-not-guilty-bond-set-400000/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-13",
+   "city": "Franklin",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.9251,
+   "lng": -86.8689,
+   "title": "Fatal shooting at Franklin home",
+   "summary": "Police allege a 48-year-old man shot a 58-year-old man at home. Arrested and charged with criminal homicide. Bond set at $2 million.",
+   "motive": "Personal dispute according to Franklin police.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WSMV",
+     "label": "Personal dispute led to Franklin’s first homicide of 2026, police say",
+     "url": "https://www.wsmv.com/2026/12/14/franklin-police-investigating-citys-first-homicide-2026/"
+    },
+    {
+     "source": "WSMV",
+     "label": "'Not random.' Brentwood man charged after fatal shooting at Franklin home in Tennessee",
+     "url": "https://www.wsmv.com/2026/12/14/2m-bond-brentwood-man-charged-after-fatal-shooting-franklin-home-police-say/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-13",
+   "city": "Durant",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 33.075,
+   "lng": -89.8545,
+   "title": "Person critically injured in Durant shooting",
+   "summary": "Durant’s police chief said gunfire from a vehicle critically injured a person outside a store. The case remained under investigation.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WLBT",
+     "url": "https://www.wlbt.com/2026/12/14/one-critical-condition-after-durant-shooting-mayor-announces-curfew/?outputType=amp"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-13",
+   "city": "Orlando",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 28.54,
+   "lng": -81.38,
+   "title": "Downtown parking garage homicide",
+   "summary": "Incident: The victim was found with multiple gunshot wounds on the sixth floor of a downtown parking garage. He subsequently died in hospital.\nStatus: Police arrested a suspect at the garage. He faces first-degree murder charges and was ordered held without bond on December 14.",
+   "motive": "Relationship/motive: Unverified.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Court and police reporting",
+     "url": "https://www.wesh.com/article/orlando-garage-murder-suspect-held-no-bond/74701666",
+     "source": "wesh.com"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-13",
+   "city": "Conway",
+   "state": "AR",
+   "state_name": "Arkansas",
+   "lat": 35.0887,
+   "lng": -92.4421,
+   "title": "One killed, teenage girl injured",
+   "summary": "Incident: Police responding to a reported moped crash discovered two shooting victims. Investigators traced the shooting to Griffith Street.\nStatus: The accused faces capital murder, attempted capital murder and additional charges.\nAdditional defendants: a 48-year-old man faces possession and theft-related charges. A 20-year-old man faces a separate threatening allegation. Neither was reported charged with murder.",
+   "motive": "Relationship/motive: Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "December 14 investigation update",
+     "url": "https://arkansasradio.com/2026/12/conway-griffith-street-fatal-shooting-additional-charges/",
+     "source": "arkansasradio.com"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-13",
+   "city": "Birmingham",
+   "state": "AL",
+   "state_name": "Alabama",
+   "lat": 33.519,
+   "lng": -86.81,
+   "title": "Fatal shooting near Legion Field",
+   "summary": "Incident: Police heard gunfire around 2:20 a.m. near Arkadelphia Road and Eighth Avenue West. The victim died at the scene.",
+   "motive": "Relationship/motive: Unknown.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Initial police account",
+     "url": "https://www.wbrc.com/2026/12/13/birmingham-police-man-killed-another-injured-shooting-sunday-morning/",
+     "source": "wbrc.com"
+    },
+    {
+     "label": "Coroner identification",
+     "url": "https://www.wvtm13.com/article/fatal-shooting-birmingham-8th-ave-1-dead-1-injured/74696700",
+     "source": "wvtm13.com"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-12",
+   "city": "Jackson",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 32.2988,
+   "lng": -90.1848,
+   "title": "Second arrest in family gathering shooting",
+   "summary": "Police allege a 27-year-old man shot the victim. He surrendered and was charged with murder. A 22-year-old woman was arrested for aggravated assault. Initial bonds were $2 million and $750,000 respectively. Investigation active.",
+   "motive": "Police report a verbal dispute. Motive undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "WLBT",
+     "label": "Second suspect identified in East County Line Road homicide",
+     "url": "https://www.wlbt.com/2026/12/16/second-suspect-identified-east-county-line-road-homicide/"
+    },
+    {
+     "source": "WAPT",
+     "label": "Woman arrested after deadly shooting at northeast Jackson shopping plaza",
+     "url": "https://www.wapt.com/article/woman-arrested-after-deadly-shooting-at-northeast-jackson-shopping-plaza/74715015"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-11",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Two killed in North Memphis shooting",
+   "summary": "Memphis police confirmed that four people were shot at a gas station. Two died, one was critically injured, and one had noncritical injuries. Police determined that a fifth person initially linked to the case was shot elsewhere.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Updated victim count and investigation",
+     "source": "Memphis Police Department",
+     "url": "https://www.memphispolice.org/news/mpd-seeks-three-suspects-in-deadly-chelsea-avenue-shooting/"
+    },
+    {
+     "label": "Incident reporting",
+     "source": "Action News 5",
+     "url": "https://www.actionnews5.com/2026/12/12/two-dead-two-critical-one-injured-after-north-memphis-mass-shooting/"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.wsmv.com/2026/12/13/memphis-police-search-3-suspects-chelsea-avenue-mass-shooting/",
+     "source": "wsmv.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Deadly mass shooting in Memphis, Tennessee\n\nTwo people were killed at a Chelsea Avenue gas station, and others were wounded.\n\nDec 11, 2026",
+     "posted_at": "2026-12-28T05:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Fatal shooting near Germanshire Elementary",
+   "summary": "One man died and two people were critically injured. Police reported charges against a juvenile, including first-degree murder and two counts of attempted first-degree murder.",
+   "motive": "The murder charge alleges the killing occurred during a robbery.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "Action News 5",
+     "url": "https://www.actionnews5.com/2026/12/10/mpd-1-dead-2-critical-after-shooting-near-southeast-memphis-elementary-school/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-10",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Woman critically injured in Frayser shooting",
+   "summary": "A woman was hospitalized in critical condition after a separate shooting in Frayser.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "Action News 5",
+     "url": "https://www.actionnews5.com/2026/12/10/one-critical-following-frayser-shooting/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-10",
+   "city": "Short Creek",
+   "state": "KY",
+   "state_name": "Kentucky",
+   "lat": 37.528,
+   "lng": -86.474,
+   "title": "Shooting victim dies, charge upgraded",
+   "summary": "Deputies allege the accused shot the victim when he intervened in a dispute. The victim died Dec. 16. The accused now faces murder and arraignment Dec. 23.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Shooting victim dies, charge upgraded",
+     "source": "WDRB + WAVE",
+     "url": "https://www.wdrbwave.com/2026/12/18/grayson-county-man-has-charges-upgraded-murder-after-shooting-victim-dies-hospital/"
+    },
+    {
+     "label": "Shooting victim dies, charge upgraded",
+     "source": "WBKO",
+     "url": "https://www.wbko.com/2026/12/17/man-dies-gunshot-wounds-after-police-respond-grayson-county-dispute-mans-charges-upgraded-murder-court-docs-say/"
+    },
+    {
+     "label": "Shooting victim dies, charge upgraded",
+     "source": "Dermitt Funeral Home",
+     "url": "https://www.dermittfuneralhome.com/obituaries"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-10",
+   "city": "Palm Coast",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 29.585,
+   "lng": -81.208,
+   "title": "Son arrested in death of mother",
+   "summary": "Detectives allege a fatal assault following an argument Dec. 10, reported Dec. 14. Arrested Dec. 16 for second-degree murder, evidence tampering, misuse of identification and disturbance of a body. Held without bond.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Son arrested in death of mother",
+     "source": "Flagler County Sheriff",
+     "url": "https://flaglersheriff.com/news/palm-coast-man-arrested-for-murdering-mother-attempting-to-cover-up-crime/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-10",
+   "city": "Hot Springs",
+   "state": "AR",
+   "state_name": "Arkansas",
+   "lat": 34.5037,
+   "lng": -93.0552,
+   "title": "Missing woman found dead in Garland County",
+   "summary": "A 70-year-old woman was reported missing December 3 and found dead December 10. The precise date and cause of death were unverified. Her husband was charged with first-degree murder and evidence tampering.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "KATV via KTLO",
+     "url": "https://www.ktlo.com/2026/12/11/missing-hot-springs-woman-found-dead-husband-charged-with-her-murder/2/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-09",
+   "city": "Clifton",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.39,
+   "lng": -87.99,
+   "title": "Prison nurse killed in reported assault",
+   "summary": "A 31-year-old nurse died following an alleged assault at the South Central Correctional Facility. Authorities identified an inmate as the suspect.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WSMV",
+     "url": "https://www.wsmv.com/2026/12/10/live-updates-convicted-murderer-accused-fatally-stabbing-nurse-tn-prison-heres-what-we-know/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-09",
+   "city": "Senatobia",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 34.6176,
+   "lng": -89.9687,
+   "title": "Two fatally shot in Senatobia",
+   "summary": "Police found a couple fatally shot. Their son was held in Tennessee pending extradition to Mississippi, where he faced two first-degree murder counts.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WLBT",
+     "url": "https://www.wlbt.com/2026/12/10/son-charged-deaths-parents-found-shot-senatobia-home/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-09",
+   "city": "Birmingham",
+   "state": "AL",
+   "state_name": "Alabama",
+   "lat": 33.519,
+   "lng": -86.81,
+   "title": "Fatal stabbing on Gallant Drive",
+   "summary": "A 36-year-old man died in hospital after a stabbing. Police investigated the death as a homicide and reported detaining a person of interest.",
+   "motive": "The coroner’s office described a reported domestic assault.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WBRC",
+     "url": "https://www.wbrc.com/2026/12/10/birmingham-man-stabbed-death-during-domestic-assault/?outputType=amp"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-08",
+   "city": "Southside",
+   "state": "WV",
+   "state_name": "West Virginia",
+   "lat": 38.69,
+   "lng": -82.04,
+   "title": "Man critically injured in Mason County shooting",
+   "summary": "Deputies said a man was shot twice and hospitalized in critical but stable condition. A 64-year-old woman was charged with attempted murder.",
+   "motive": "The sheriff’s office described a domestic situation.",
+   "categories": [
+    "violent"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WSAZ",
+     "url": "https://www.wsaz.com/2026/12/09/woman-charged-with-attempted-murder-after-shooting-man-twice/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-07",
+   "city": "Memphis",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 35.15,
+   "lng": -90.049,
+   "title": "Arrest in Ponderosa Pine Trail shooting",
+   "summary": "Police say the victim identified the alleged shooter to his brother before dying. A 21-year-old man was booked Dec. 16 on second-degree murder and firearm charges.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Arrest in Ponderosa Pine Trail shooting",
+     "source": "Action News 5",
+     "url": "https://www.actionnews5.com/2026/12/17/one-charged-after-deadly-shooting-victim-ids-suspect/"
+    },
+    {
+     "label": "Arrest in Ponderosa Pine Trail shooting",
+     "source": "WREG via AOL",
+     "url": "https://www.aol.com/articles/victim-identifies-hickory-hill-shooter-224137000.html"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-07",
+   "city": "Pompano Beach",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 26.2379,
+   "lng": -80.1248,
+   "title": "Fatal shooting after reported roommate dispute",
+   "summary": "The victim died in hospital. Broward deputies arrested his roommate on a second-degree murder charge.",
+   "motive": "Sheriff’s investigators described an argument between roommates.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "Broward Sheriff’s Office",
+     "url": "https://www.sheriff.org/pio/breaking-news/one-dead-one-arrested-in-pompano-beach-homicide/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-06",
+   "city": "Pass Creek District",
+   "state": "SD",
+   "state_name": "South Dakota",
+   "lat": 43.2548,
+   "lng": -102.0056,
+   "title": "Fatal stabbing in Pass Creek District",
+   "summary": "Tribal officials said responders found two men with possible stab wounds. One died, and investigators took two people into custody. Tribal investigators and the FBI were investigating.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "The Rapid City Post",
+     "url": "https://rapidcitypost.com/one-dead-two-in-custody-after-stabbing-in-pass-creek-district"
+    },
+    {
+     "label": "Tribal public safety statement reported by KELO",
+     "source": "KELO via AOL",
+     "url": "https://www.aol.com/articles/1-dead-2-custody-bennet-185448000.html"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-06",
+   "city": "Lexington",
+   "state": "KY",
+   "state_name": "Kentucky",
+   "lat": 38.04,
+   "lng": -84.504,
+   "title": "Coroner identifies fatal shooting victim",
+   "summary": "Police found a man with a fatal gunshot wound. The Fayette County coroner classified the death as homicide.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WKYT",
+     "url": "https://www.wkyt.com/2026/12/09/nicholasville-man-killed-weekend-lexington-shooting/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-05",
+   "city": "Nashville",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 36.163,
+   "lng": -86.782,
+   "title": "Second teenager arrested",
+   "summary": "Incident: A 38-year-old bystander was killed in crossfire at Overlook Ridge Apartments.\nDevelopment: Police charged a 15-year-old on December 10 and a 16-year-old on December 11 with criminal homicide. Both were placed in juvenile detention.",
+   "motive": "Relationship: No involvement by the victim in the underlying dispute was reported.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Official Nashville Police release",
+     "url": "https://www.nashville.gov/departments/police/news/second-teen-arrested-last-saturdays-fatal-shooting-at-overlook-ridge-apts-buena-vista-pike",
+     "source": "nashville.gov"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-05",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 35.4676,
+   "lng": -97.5164,
+   "title": "Fatal shooting at graduation party",
+   "summary": "Police listed the case as a homicide. They said a firearm discharged as a person handled it inside a truck, killing an 18-year-old. The person was booked on a murder complaint.",
+   "motive": "Undisclosed. The police account did not establish whether the discharge was intentional.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "City of Oklahoma City",
+     "url": "https://content.govdelivery.com/bulletins/gd/OKOKC-435684e?wgt_ref=OKOKC_WIDGET_6"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-04",
+   "city": "Burns",
+   "state": "WY",
+   "state_name": "Wyoming",
+   "lat": 41.19,
+   "lng": -104.36,
+   "title": "Fatal shooting in Burns",
+   "summary": "A man was fatally shot. Two 41-year-olds were charged with first-degree murder.",
+   "motive": "Prosecutors allege retaliation over a reported sexual assault.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "Cowboy State Daily",
+     "url": "https://cowboystatedaily.com/2026/12/08/prosecutors-say-burns-couple-murdered-man-as-retaliation-for-alleged-sex-assault/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-04",
+   "city": "Nashville",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 36.163,
+   "lng": -86.782,
+   "title": "Fatal stabbing in Hermitage",
+   "summary": "Metro Nashville homicide detectives investigated after a 53-year-old man sustained a fatal stab wound in Hermitage.",
+   "motive": "Police were investigating a self-defense claim.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "Metro Nashville Police Department",
+     "url": "https://www.nashville.gov/departments/police/news/self-defense-claim-investigated-fatal-stabbing"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-04",
+   "city": "Birmingham",
+   "state": "AL",
+   "state_name": "Alabama",
+   "lat": 33.519,
+   "lng": -86.81,
+   "title": "Fatal Wylam shooting",
+   "summary": "A 36-year-old man died after being shot in Wylam. Police arrested a 19-year-old on a capital murder charge.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WBRC",
+     "url": "https://www.wbrc.com/2026/12/10/birmingham-teen-charged-with-capital-murder-wylam-shooting/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-12-02",
+   "city": "Birmingham",
+   "state": "AL",
+   "state_name": "Alabama",
+   "lat": 33.519,
+   "lng": -86.81,
+   "title": "Second arrest in Kingston double homicide",
+   "summary": "Police announced a second arrest in the 12th Court North shooting. The second suspect faces capital murder, felony murder and shooting into an occupied dwelling. Held without bond.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Second arrest in Kingston double homicide",
+     "source": "WIAT via AOL",
+     "url": "https://www.aol.com/articles/birmingham-police-second-arrest-double-170302000.html"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-11-29",
+   "city": "Lexington",
+   "state": "KY",
+   "state_name": "Kentucky",
+   "lat": 38.04,
+   "lng": -84.504,
+   "title": "Old Georgetown Street • second arrest",
+   "summary": "One defendant pleaded not guilty to charges including murder Dec 3. A second defendant was arrested Dec 4 on attempted murder and felon firearm possession charges.",
+   "motive": "Undisclosed",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Homicide investigations | City of Lexington, Kentucky",
+     "source": "Lexington Police",
+     "url": "https://www.lexingtonky.gov/government/departments-programs/public-safety/police/bureau-investigation/homicide-investigations"
+    },
+    {
+     "label": "Man charged in deadly Lexington shooting enters plea",
+     "source": "WKYT",
+     "url": "https://www.wkyt.com/2026/12/03/man-charged-deadly-lexington-shooting-enters-plea/"
+    },
+    {
+     "label": "Police make second arrest in Old Georgetown Street homicide investigation",
+     "source": "WKYT",
+     "url": "https://www.wkyt.com/2026/12/04/second-person-charged-lexington-homicide-old-georgetown-street/"
+    },
+    {
+     "label": "Second arrest made in Old Georgetown Street homicide investigation",
+     "source": "LEX 18",
+     "url": "https://www.lex18.com/news/covering-kentucky/lexington-police-make-second-arrest-in-old-georgetown-street-homicide-investigation"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-11-25",
+   "city": "Riverview",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 27.866,
+   "lng": -82.326,
+   "title": "Teen homicide arrests",
+   "summary": "One 17-year-old was arrested Dec 18 and another Dec 19. Both face first-degree murder, armed robbery and burglary charges.",
+   "motive": "Sheriff alleges a planned robbery during a drug transaction.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "Hillsborough County Sheriff’s Office",
+     "label": "Teen homicide arrests",
+     "url": "https://teamhcso.com/News/PressRelease/c0ded0ea-cd34-473d-97f4-d7ac3a5c4374/26-210"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-11-21",
+   "city": "Hattiesburg",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 31.3271,
+   "lng": -89.2903,
+   "title": "Fatal Quinn Street shooting",
+   "summary": "A man died after being shot on Quinn Street. Police announced first-degree murder charges against two people, with one charged as a principal.",
+   "motive": "Police said one defendant and the victim knew each other. Motive remained undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WDAM",
+     "url": "https://www.wdam.com/2026/12/10/second-person-charged-connection-with-fatal-quinn-street-shooting/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-11-18",
+   "city": "Columbia",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 31.2524,
+   "lng": -89.8348,
+   "title": "Fatal stabbing in Columbia",
+   "summary": "A 64-year-old man was found dead. The case against the accused went to a grand jury following a preliminary hearing on murder and evidence tampering allegations.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WDAM",
+     "url": "https://www.wdam.com/2026/12/11/new-details-columbia-fatal-stabbing-case-headed-grand-jury/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-11-15",
+   "city": "Jackson",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 32.2988,
+   "lng": -90.1848,
+   "title": "Three killed in Azalea Drive shooting",
+   "summary": "Three people were killed and a fourth was injured. A judge denied bond to a 21-year-old man who faces three capital murder counts and other charges. His lawyer said he was absent from the scene.",
+   "motive": "Undisclosed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Incident reporting",
+     "source": "WLBT",
+     "url": "https://www.wlbt.com/2026/12/05/one-arrested-connection-with-azalea-drive-triple-homicide/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-09-25",
+   "city": "New Town",
+   "state": "ND",
+   "state_name": "North Dakota",
+   "lat": 47.98,
+   "lng": -102.49,
+   "title": "Two defendants charged",
+   "summary": "Incident: Both victims were fatally shot at a residence.\nDevelopment: Federal indictment filed November 18. Both defendants pleaded not guilty November 30. December 5 reporting indicated detention without bond and a January 26, 2027 trial date. Their relationship to the victims remains unverified.",
+   "motive": "No motive confirmed.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "Medical examiner findings",
+     "url": "https://www.kfyrtv.com/2026/10/16/me-releases-information-deaths-new-town-double-murder/",
+     "source": "kfyrtv.com"
+    },
+    {
+     "label": "Court developments",
+     "url": "https://fargoherald.com/article/fargo-area-men-charged-in-new-town-shooting-that-killed-father-and-son/",
+     "source": "fargoherald.com"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-09-10",
+   "city": "Little Rock",
+   "state": "AR",
+   "state_name": "Arkansas",
+   "lat": 34.746,
+   "lng": -92.29,
+   "title": "Kanis Road shooting • charge reported",
+   "summary": "Police released the accused pending prosecutor review. Hoodline citing THV11 now reports a first-degree murder charge. Custody unconfirmed.",
+   "motive": "The accused told police he was attacked. No self-defense finding verified.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "label": "9201 Kanis Road Homicide - City of Little Rock",
+     "source": "City of Little Rock",
+     "url": "https://littlerock.gov/9201-kanis-road-homicide-2/"
+    },
+    {
+     "label": "Man, 55, Charged With Murder in Kanis Road Shooting",
+     "source": "Hoodline",
+     "url": "https://hoodline.com/2026/12/man-55-charged-with-murder-in-kanis-road-apartment-shooting-death/"
+    }
+   ],
+   "posts": []
+  },
+  {
+   "date": "2026-09-06",
+   "city": "Nashville",
+   "state": "TN",
+   "state_name": "Tennessee",
+   "lat": 36.163,
+   "lng": -86.782,
+   "title": "Sam’s Club shooting arrest",
+   "summary": "A bullet penetrated the store wall during inventory. Dec 17 arrest and juvenile criminal homicide and unlawful gun possession charges.",
+   "motive": "Police linked gunfire to a nightclub argument. No evidence the victim was targeted.",
+   "categories": [
+    "homicide"
+   ],
+   "sources": [
+    {
+     "source": "Metro Nashville Police",
+     "label": "Sam’s Club shooting arrest",
+     "url": "https://www.nashville.gov/departments/police/news/arrest-made-september-shooting-killed-frito-lay-employee-inside-south-nashville-sams-club"
+    }
+   ],
+   "posts": []
+  }
+ ]
+}
