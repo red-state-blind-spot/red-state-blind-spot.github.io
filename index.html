@@ -16,9 +16,15 @@
       <span class="sr">Search</span>
       <input id="q" type="search" placeholder="Search city, state or keyword" autocomplete="off">
     </label>
-    <label><span>From</span><input id="from" type="date"></label>
-    <label><span>To</span><input id="to" type="date"></label>
     <button id="reset" type="button">Reset</button>
+    <div class="dates" role="group" aria-label="Date range">
+      <output id="range-label" class="range-label">All dates</output>
+      <div class="slider">
+        <div class="track"><div id="fill" class="fill"></div></div>
+        <input id="from" type="range" min="0" max="0" value="0" step="1" aria-label="Start date">
+        <input id="to" type="range" min="0" max="0" value="0" step="1" aria-label="End date">
+      </div>
+    </div>
   </form>
 </header>
 <main class="layout">

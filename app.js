@@ -3,7 +3,7 @@
   "use strict";
 
   var $ = function (id) { return document.getElementById(id); };
-  var state = { all: [], from: "", to: "", q: "", selected: null, layer: null, markers: {} };
+  var state = { all: [], from: "", to: "", q: "", selected: null, layer: null, markers: {}, first: "" };
 
   // ---------- helpers ----------
   function el(tag, attrs, children) {
@@ -54,9 +54,23 @@
       return groups[k];
     }).sort(function (a, b) { return b.items.length - a.items.length || a.key.localeCompare(b.key); });
   }
+  function groupByState(list) {
+    var groups = {};
+    list.forEach(function (i) {
+      if (!groups[i.state]) groups[i.state] = { key: i.state, state_name: i.state_name, items: [] };
+      groups[i.state].items.push(i);
+    });
+    return Object.keys(groups).map(function (k) {
+      groups[k].items.sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+      return groups[k];
+    }).sort(function (a, b) { return b.items.length - a.items.length || a.state_name.localeCompare(b.state_name); });
+  }
+  // The slider works in whole days counted from the earliest incident.
+  function dayNumber(first, iso) { return Math.round((Date.parse(iso) - Date.parse(first)) / 86400000); }
+  function dayDate(first, n) { return new Date(Date.parse(first) + n * 86400000).toISOString().slice(0, 10); }
   // Dot diameter grows with the square root of the count, so area tracks the number.
   function dotSize(n) { return Math.round(Math.min(64, 18 + 10 * Math.sqrt(n - 1))); }
-  window.IncidentMap = { filterIncidents: filterIncidents, groupByPlace: groupByPlace, dotSize: dotSize };
+  window.IncidentMap = { filterIncidents: filterIncidents, groupByPlace: groupByPlace, groupByState: groupByState, dayNumber: dayNumber, dayDate: dayDate, dotSize: dotSize };
 
   if (!$("map") || typeof L === "undefined") return;
 
@@ -86,7 +100,8 @@
   function current() { return filterIncidents(state.all, state.from, state.to, state.q); }
 
   function render(fit) {
-    var groups = groupByPlace(current());
+    var list = current(), groups = groupByPlace(list), states = groupByState(list);
+    var sel = state.selected;
     if (state.layer) map.removeLayer(state.layer);
     state.layer = L.layerGroup();
     state.markers = {};
@@ -94,11 +109,11 @@
       var n = g.items.length, s = dotSize(n);
       var icon = L.divIcon({
         className: "dot-wrap",
-        html: '<div class="dot' + (state.selected === g.key ? " selected" : "") + '" style="width:' + s + "px;height:" + s + 'px">' + (n > 1 ? n : "") + "</div>",
+        html: '<div class="dot' + (sel && (sel.type === "place" ? sel.key === g.key : sel.key === g.state) ? " selected" : "") + '" style="width:' + s + "px;height:" + s + 'px">' + (n > 1 ? n : "") + "</div>",
         iconSize: [s, s], iconAnchor: [s / 2, s / 2]
       });
       var m = L.marker([g.lat, g.lng], { icon: icon, title: g.key + ": " + n + (n === 1 ? " incident" : " incidents"), keyboard: true, riseOnHover: true, zIndexOffset: n * 10 });
-      m.on("click", function () { select(g.key, false); });
+      m.on("click", function () { select({ type: "place", key: g.key }, false); });
       m.addTo(state.layer);
       state.markers[g.key] = m;
     });
@@ -106,9 +121,11 @@
     if (fit && groups.length) {
       map.fitBounds(L.latLngBounds(groups.map(function (g) { return [g.lat, g.lng]; })), { padding: [30, 30], maxZoom: 9 });
     }
-    if (state.selected && !groups.some(function (g) { return g.key === state.selected; })) state.selected = null;
-    if (state.selected) showPlace(groups.filter(function (g) { return g.key === state.selected; })[0]);
-    else showList(groups);
+    var found = sel && (sel.type === "place" ? groups : states).filter(function (g) { return g.key === sel.key; })[0];
+    if (!found) state.selected = null;
+    if (!found) showList(states);
+    else if (sel.type === "place") showPlace(found);
+    else showState(found);
   }
 
   function rangeText() {
@@ -118,24 +135,26 @@
     return "all dates";
   }
 
-  function showList(groups) {
-    var total = groups.reduce(function (a, g) { return a + g.items.length; }, 0);
+  function plural(n, word) { return n + " " + word + (n === 1 ? "" : "s"); }
+
+  function showList(states) {
+    var total = states.reduce(function (a, g) { return a + g.items.length; }, 0);
     body.innerHTML = "";
-    body.appendChild(el("p", { class: "stats", text: total + (total === 1 ? " incident" : " incidents") + " in " + groups.length + (groups.length === 1 ? " place" : " places") + ", " + rangeText() + (state.q ? ', matching "' + state.q + '"' : "") + ". Tap a dot or a place for details." }));
-    if (!groups.length) { body.appendChild(el("p", { class: "empty", text: "Nothing matches these filters." })); return; }
+    body.appendChild(el("p", { class: "stats", text: plural(total, "incident") + " in " + plural(states.length, "state") + ", " + rangeText() + (state.q ? ', matching "' + state.q + '"' : "") + ". Tap a state or a dot for details." }));
+    if (!states.length) { body.appendChild(el("p", { class: "empty", text: "Nothing matches these filters." })); return; }
     var ul = el("ul", { class: "places" });
-    groups.forEach(function (g) {
-      ul.appendChild(el("li", {}, [el("button", { type: "button", onclick: function () { select(g.key, true); } }, [
-        el("span", { text: g.city + ", " + g.state_name }), el("span", { class: "count", text: String(g.items.length) })
+    states.forEach(function (g) {
+      ul.appendChild(el("li", {}, [el("button", { type: "button", onclick: function () { select({ type: "state", key: g.key }, true); } }, [
+        el("span", { text: g.state_name }), el("span", { class: "count", text: String(g.items.length) })
       ])]));
     });
     body.appendChild(ul);
   }
 
-  function incidentCard(i) {
+  function incidentCard(i, showCity) {
     var kids = [
       el("h3", { text: i.title || "Incident" }),
-      el("p", { class: "meta" }, [document.createTextNode(fmtDate(i.date))].concat((i.categories || []).map(function (c) { return el("span", { class: "tag", text: c }); })))
+      el("p", { class: "meta" }, [document.createTextNode((showCity ? i.city + " \u00b7 " : "") + fmtDate(i.date))].concat((i.categories || []).map(function (c) { return el("span", { class: "tag", text: c }); })))
     ];
     if (i.summary) kids.push(el("p", { text: i.summary }));
     if (i.people) kids.push(el("p", {}, [el("span", { class: "label", text: "People: " }), document.createTextNode(i.people)]));
@@ -150,22 +169,31 @@
     return el("article", { class: "incident" }, kids);
   }
 
-  function showPlace(g) {
+  function showDetail(heading, items, showCity) {
+    var top = body.scrollTop, same = body.dataset.heading === heading;
     body.innerHTML = "";
-    body.appendChild(el("button", { class: "back", type: "button", text: "\u2190 All places", onclick: function () { select(null, false); } }));
-    body.appendChild(el("h2", { class: "place-title", text: g.city + ", " + g.state_name }));
-    body.appendChild(el("p", { class: "stats", text: g.items.length + (g.items.length === 1 ? " incident" : " incidents") + ", " + rangeText() }));
-    g.items.forEach(function (i) { body.appendChild(incidentCard(i)); });
-    body.scrollTop = 0;
+    body.dataset.heading = heading;
+    body.appendChild(el("button", { class: "back", type: "button", text: "\u2190 All states", onclick: function () { select(null, false); } }));
+    body.appendChild(el("h2", { class: "place-title", text: heading }));
+    body.appendChild(el("p", { class: "stats", text: plural(items.length, "incident") + ", " + rangeText() }));
+    items.forEach(function (i) { body.appendChild(incidentCard(i, showCity)); });
+    body.scrollTop = same ? top : 0;
   }
+  function showPlace(g) { showDetail(g.city + ", " + g.state_name, g.items, false); }
+  function showState(g) { showDetail(g.state_name, g.items, true); }
 
-  function select(key, pan) {
-    state.selected = key;
+  function select(sel, move) {
+    state.selected = sel;
+    body.dataset.heading = "";
     render(false);
-    if (key && state.markers[key]) {
-      if (pan) map.setView(state.markers[key].getLatLng(), Math.max(map.getZoom(), 8));
-      if (mobile.matches) setSheet("open");
-    } else if (mobile.matches) setSheet("");
+    if (sel && move && sel.type === "state") {
+      var points = current().filter(function (i) { return i.state === sel.key; }).map(function (i) { return [i.lat, i.lng]; });
+      // On a phone the list covers the bottom of the map, so keep the dots above it.
+      var covered = mobile.matches ? Math.round(map.getSize().y * 0.4) : 0;
+      map.fitBounds(L.latLngBounds(points), { paddingTopLeft: [30, 30], paddingBottomRight: [30, 30 + covered], maxZoom: 9 });
+    }
+    // A state keeps the sheet low so its dots stay visible; a single place opens it.
+    if (mobile.matches) setSheet(sel && sel.type === "place" ? "open" : "");
   }
 
   // ---------- controls ----------
@@ -174,18 +202,43 @@
     clearTimeout(timer);
     timer = setTimeout(function () { state.q = e.target.value.trim(); state.selected = null; render(true); }, 150);
   });
-  $("from").addEventListener("change", function (e) { state.from = e.target.value; render(false); });
-  $("to").addEventListener("change", function (e) { state.to = e.target.value; render(false); });
+  var from = $("from"), to = $("to");
+
+  // Read the two thumbs; an end left at the edge means "no limit" on that side.
+  function readSlider() {
+    var max = +from.max, a = +from.value, b = +to.value;
+    state.from = a > 0 ? dayDate(state.first, a) : "";
+    state.to = b < max ? dayDate(state.first, b) : "";
+    var left = max ? a / max * 100 : 0, right = max ? b / max * 100 : 100;
+    $("fill").style.left = left + "%";
+    $("fill").style.width = (right - left) + "%";
+    // Keep the start thumb reachable when both sit at the right-hand end.
+    from.style.zIndex = a > max / 2 ? 3 : 1;
+    var first = fmtDate(dayDate(state.first, a)), last = fmtDate(dayDate(state.first, b));
+    $("range-label").textContent = first === last ? first : first + " \u2013 " + last;
+    from.setAttribute("aria-valuetext", first);
+    to.setAttribute("aria-valuetext", last);
+  }
+  function slide(e) {
+    if (+from.value > +to.value) e.target.value = e.target === from ? to.value : from.value;
+    readSlider();
+    render(false);
+  }
+  from.addEventListener("input", slide);
+  to.addEventListener("input", slide);
   $("reset").addEventListener("click", function () {
-    $("q").value = ""; $("from").value = ""; $("to").value = "";
-    state.q = state.from = state.to = ""; state.selected = null; render(true);
+    $("q").value = ""; from.value = 0; to.value = to.max;
+    state.q = ""; state.selected = null; readSlider(); render(true);
   });
 
   fetch("incidents.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (data) {
     state.all = data.incidents || [];
     var dates = state.all.map(function (i) { return i.date; }).sort();
     if (dates.length) {
-      ["from", "to"].forEach(function (id) { $(id).min = dates[0]; $(id).max = dates[dates.length - 1]; });
+      state.first = dates[0];
+      from.max = to.max = dayNumber(dates[0], dates[dates.length - 1]);
+      from.value = 0; to.value = to.max;
+      readSlider();
     }
     render(true);
   }).catch(function () {
