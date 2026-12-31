@@ -1,6 +1,81 @@
 {
- "generated_at": "2026-12-31T02:33:59+00:00",
+ "generated_at": "2026-12-31T13:21:09+00:00",
  "incidents": [
+  {
+   "date": "2026-12-29",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 35.4676,
+   "lng": -97.5164,
+   "title": "Woman shot dead at Oklahoma City, Oklahoma home with two children inside",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://okcfox.com/news/local/911-call-reports-shooting-woman-killed-man-detained-for-questioning-in-okc",
+     "source": "okcfox.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Woman shot dead at Oklahoma City, Oklahoma home with two children inside\n\nPolice took a man into custody, FOX 25 reported Dec 29.\n\nDec 29, 2026",
+     "posted_at": "2026-12-30T23:37:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "city": "Lincoln",
+   "state": "NE",
+   "state_name": "Nebraska",
+   "lat": 40.814,
+   "lng": -96.703,
+   "title": "Woman critically hurt, allegedly pushed from moving car in Lincoln, Nebraska",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://klin.com/2026/12/30/woman-suffers-life-threatening-injuries-after-being-pushed-from-moving-car/",
+     "source": "klin.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Woman critically hurt, allegedly pushed from moving car in Lincoln, Nebraska\n\nA man was arrested on a first-degree domestic assault count, KLIN reported Dec 30.\n\nDec 29, 2026",
+     "posted_at": "2026-12-30T22:37:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "city": "Orange County",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 28.514,
+   "lng": -81.323,
+   "title": "Man shot dead, woman wounded in Orange County, Florida",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.clickorlando.com/news/local/2026/12/29/man-killed-woman-injured-in-orange-county-shooting/",
+     "source": "clickorlando.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead, woman wounded in Orange County, Florida\n\nAs of Dec 29, deputies were still investigating.\n\nDec 29, 2026",
+     "posted_at": "2026-12-31T04:07:00-05:00"
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "city": "Lincoln",
@@ -53,6 +128,31 @@
   },
   {
    "date": "2026-12-28",
+   "city": "Ava",
+   "state": "MO",
+   "state_name": "Missouri",
+   "lat": 36.952,
+   "lng": -92.66,
+   "title": "Senior killed in Missouri; suspect had pending assault case",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://ozarkradionews.com/local-news/douglas-county-homicide-suspect-held-without-bond-court-records-reveal-prior-felony-warrant",
+     "source": "ozarkradionews.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Senior killed in Missouri; suspect had pending assault case\n\nAs of Dec 29, a 60-year-old man was charged with murder.\n\nAva, Missouri\nDec 28, 2026",
+     "posted_at": "2026-12-31T02:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
    "city": "Harrodsburg",
    "state": "KY",
    "state_name": "Kentucky",
@@ -92,12 +192,46 @@
      "label": "Article",
      "url": "https://www.lex18.com/news/covering-kentucky/georgetown-man-charged-with-murder-days-after-posting-bond-in-domestic-violence-case",
      "source": "lex18.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.lex18.com/news/covering-kentucky/man-charged-in-scott-county-womans-death-previously-convicted-in-connection-with-pregnant-teens-2004-murder",
+     "source": "lex18.com"
     }
    ],
    "posts": [
     {
      "text": "Kentucky woman found dead at home; suspect was out on bond\n\nAs of Dec 28, a man was charged with murder.\n\nGeorgetown, Kentucky\nDec 28, 2026",
      "posted_at": "2026-12-29T20:37:00-05:00"
+    },
+    {
+     "text": "Update: Kentucky suspect had prior murder plot plea\n\nThe 2004 victim was pregnant, LEX18 reported Dec 29.\n\nGeorgetown, Kentucky\nDec 28, 2026",
+     "posted_at": "2026-12-31T03:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "city": "Tallahassee",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 30.438,
+   "lng": -84.281,
+   "title": "Man critically wounded at Tallahassee, Florida gas station",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.wctv.tv/2026/12/29/tpd-adult-male-injured-shooting-west-pensacola-street/",
+     "source": "wctv.tv"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man critically wounded at Tallahassee, Florida gas station\n\nAs of Dec 28, police had not named a suspect.\n\nDec 28, 2026",
+     "posted_at": "2026-12-31T07:07:00-05:00"
     }
    ]
   },
@@ -117,12 +251,21 @@
      "label": "Article",
      "url": "https://www.wctv.tv/2026/12/28/woman-critically-injured-following-shooting-dian-road-tallahassee-police-say/",
      "source": "wctv.tv"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.wctv.tv/2026/12/29/man-charged-with-attempted-homicide-dian-road-shooting/",
+     "source": "wctv.tv"
     }
    ],
    "posts": [
     {
      "text": "Woman critically wounded in Tallahassee, Florida shooting\n\nAs of Dec 28, police said a suspect had been detained.\n\nDec 28, 2026",
      "posted_at": "2026-12-29T18:07:00-05:00"
+    },
+    {
+     "text": "Update: Felon charged in girlfriend's shooting in Tallahassee, Florida\n\nShe was shot in the head. He claimed she shot herself by accident; detectives dispute that, WCTV reported Dec 29.\n\nDec 28, 2026",
+     "posted_at": "2026-12-31T01:07:00-05:00"
     }
    ]
   },
@@ -148,6 +291,31 @@
     {
      "text": "Florida man shot dead; his dog also hurt\n\nAs of Dec 28, a suspect had been arrested on murder and animal cruelty charges.\n\nSarasota, Florida\nDec 28, 2026",
      "posted_at": "2026-12-29T15:37:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "city": "Orlando",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 28.54,
+   "lng": -81.38,
+   "title": "Man stabbed to death in Orlando, Florida after altercation",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.clickorlando.com/news/local/2026/12/29/74-year-old-man-arrested-in-deadly-orlando-stabbing/",
+     "source": "clickorlando.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man stabbed to death in Orlando, Florida after altercation\n\nA 61-year-old man died. As of Dec 29, a 74-year-old man faced a second-degree murder charge.\n\nDec 28, 2026",
+     "posted_at": "2026-12-31T08:07:00-05:00"
     }
    ]
   },
@@ -242,12 +410,21 @@
      "label": "Article",
      "url": "https://fox23.com/news/local/tulsa-police-investigating-north-tulsa-shooting-12-27-2026",
      "source": "fox23.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://okcfox.com/news/local/oklahoma-mother-son-arrested-in-connection-to-deadly-shooting-stabbing",
+     "source": "okcfox.com"
     }
    ],
    "posts": [
     {
      "text": "Man found fatally shot in street in Tulsa, Oklahoma\n\nAs of Dec 28, police were investigating.\n\nDec 27, 2026",
      "posted_at": "2026-12-30T01:37:00-05:00"
+    },
+    {
+     "text": "Update: Mother and son arrested in Tulsa, Oklahoma killing\n\nThe victim had gunshot and stab wounds. Both were held on first-degree murder complaints, FOX 25 said Dec 29.\n\nDec 27, 2026",
+     "posted_at": "2026-12-31T00:07:00-05:00"
     }
    ]
   },
@@ -853,6 +1030,31 @@
   },
   {
    "date": "2026-12-26",
+   "city": "Elkhart County",
+   "state": "IN",
+   "state_name": "Indiana",
+   "lat": 41.6,
+   "lng": -85.864,
+   "title": "Indiana inmate beaten to death in jail; cellmate accused",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.wndu.com/2026/12/29/inmate-accused-killing-cellmate-elkhart-county-jail/",
+     "source": "wndu.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Indiana inmate beaten to death in jail; cellmate accused\n\nA 51-year-old man died. As of Dec 29, a judge had found probable cause for murder.\n\nElkhart County, Indiana\nDec 26, 2026",
+     "posted_at": "2026-12-31T06:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
    "city": "St. Petersburg",
    "state": "FL",
    "state_name": "Florida",
@@ -1192,12 +1394,21 @@
      "label": "Article",
      "url": "https://wibc.com/906243/4-year-old-boy-killed-in-christmas-day-shooting-in-indy/",
      "source": "wibc.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://wibc.com/906427/suspect-arrested-in-christmas-day-homicide-of-4-year-old-boy/",
+     "source": "wibc.com"
     }
    ],
    "posts": [
     {
      "text": "Child killed at Indianapolis, Indiana home on Christmas Day\n\nFamily says bullets came through a wall as he sat on his bed. A woman was critically hurt.\n\nDec 25, 2026",
      "posted_at": "2026-12-29T10:07:00-05:00"
+    },
+    {
+     "text": "Update: Arrest in Christmas Day killing of child in Indianapolis, Indiana\n\nA man was arrested Dec 28 on a preliminary murder charge.\n\nDec 25, 2026",
+     "posted_at": "2026-12-30T23:07:00-05:00"
     }
    ]
   },
@@ -1249,12 +1460,21 @@
      "source": "Hillsborough County Sheriff’s Office",
      "label": "Case details",
      "url": "https://teamhcso.com/News/PressRelease/73d2c903-5e0b-405f-859b-d87b4e674bf1/en-US"
+    },
+    {
+     "label": "Article",
+     "url": "https://teamhcso.com/News/PressRelease/3c01a1c2-4998-4c01-86a6-e158531ab27d/en-US",
+     "source": "teamhcso.com"
     }
    ],
    "posts": [
     {
      "text": "Two men dead after reported shooting at Tampa, Florida apartment complex.\n\nThe sheriff’s office is investigating. No suspect has been named.\n\nDec 25, 2026",
      "posted_at": "2026-12-28T15:07:00-05:00"
+    },
+    {
+     "text": "Update: Second arrest in Tampa, Florida double killing\n\nTwo men died. As of Dec 29, two were arrested on murder charges.\n\nDec 25, 2026",
+     "posted_at": "2026-12-30T22:07:00-05:00"
     }
    ]
   },
@@ -2084,6 +2304,31 @@
     {
      "text": "Two young men gunned down near a party in Tulsa, Oklahoma, just days before Christmas.\n\nThe victims were 24 and 28. Police are asking for tips.\n\nDec 20, 2026",
      "posted_at": "2026-12-27T09:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "city": "Louisville",
+   "state": "MS",
+   "state_name": "Mississippi",
+   "lat": 33.124,
+   "lng": -89.055,
+   "title": "Young man shot dead in Mississippi; two suspects charged",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.wtva.com/2026/12/29/2-teens-arrested-connection-with-louisville-homicide/",
+     "source": "wtva.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Young man shot dead in Mississippi; two suspects charged\n\nOne person was killed. As of Dec 29, one suspect was charged with first-degree murder.\n\nLouisville, Mississippi\nDec 20, 2026",
+     "posted_at": "2026-12-31T05:07:00-05:00"
     }
    ]
   },
