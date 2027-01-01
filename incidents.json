@@ -1,6 +1,150 @@
 {
- "generated_at": "2026-12-31T13:21:09+00:00",
+ "generated_at": "2027-01-01T13:23:30+00:00",
  "incidents": [
+  {
+   "date": "2026-12-31",
+   "city": "New Orleans",
+   "state": "LA",
+   "state_name": "Louisiana",
+   "lat": 29.951,
+   "lng": -90.072,
+   "title": "Man shot dead at New Orleans, Louisiana business",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.fox8live.com/2026/12/31/man-dead-after-being-shot-business-chef-menteur-highway-nopd-says/",
+     "source": "fox8live.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead at New Orleans, Louisiana business\n\nAs of Dec 31, police had released no further information.\n\nDec 31, 2026",
+     "posted_at": "2026-12-31T15:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "city": "St. Louis",
+   "state": "MO",
+   "state_name": "Missouri",
+   "lat": 38.627,
+   "lng": -90.1994,
+   "title": "Man shot dead in St. Louis, Missouri neighborhood",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.firstalert4.com/2026/12/31/man-shot-killed-greater-ville-neighborhood/",
+     "source": "firstalert4.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead in St. Louis, Missouri neighborhood\n\nThe man was killed Wednesday evening. As of Dec 30, homicide detectives were investigating.\n\nDec 30, 2026",
+     "posted_at": "2026-12-31T18:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "city": "Kansas City",
+   "state": "MO",
+   "state_name": "Missouri",
+   "lat": 39.1,
+   "lng": -94.579,
+   "title": "One dead, two critically hurt in Kansas City, Missouri shootings",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.kmbc.com/article/kansas-city-homicide-shooting-paseo-emanuel-cleaver-boulevard/74821616",
+     "source": "kmbc.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "One dead, two critically hurt in Kansas City, Missouri shootings\n\nA man died at a convenience store. Police believe a nearby shooting is linked. As of Dec 30, no one was in custody.\n\nDec 30, 2026",
+     "posted_at": "2026-12-31T16:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "city": "Minden",
+   "state": "LA",
+   "state_name": "Louisiana",
+   "lat": 32.6154,
+   "lng": -93.2869,
+   "title": "Man shot dead outside Louisiana Popeyes restaurant",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.kalb.com/2026/12/31/minden-family-seeks-answers-after-deadly-shooting-outside-popeyes/",
+     "source": "kalb.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead outside Louisiana Popeyes restaurant\n\nA 30-year-old man was killed. As of Dec 30, a suspect was held on a first-degree murder charge.\n\nMinden, Louisiana\nDec 30, 2026",
+     "posted_at": "2026-12-31T23:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "city": "Montgomery",
+   "state": "AL",
+   "state_name": "Alabama",
+   "lat": 32.3668,
+   "lng": -86.3,
+   "title": "Woman fatally shot in Montgomery, Alabama; man also hurt",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.waka.com/2026/12/30/police-launch-death-investigation-after-woman-killed-in-montgomery/",
+     "source": "waka.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Woman fatally shot in Montgomery, Alabama; man also hurt\n\nPolice said it appears domestic. As of Dec 30, they were investigating.\n\nDec 30, 2026",
+     "posted_at": "2027-01-01T00:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "city": "Wagoner County",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 35.96,
+   "lng": -95.52,
+   "title": "Child on life support after alleged assault in Oklahoma",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [],
+   "posts": [
+    {
+     "text": "Child on life support after alleged assault in Oklahoma\n\nHer mom's boyfriend was arrested. As of Dec 30, she was critical. He was out on bond for violating a protective order.\n\nWagoner County, Oklahoma\nDec 29, 2026",
+     "posted_at": "2026-12-31T19:07:00-05:00"
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "city": "Oklahoma City",
@@ -17,12 +161,21 @@
      "label": "Article",
      "url": "https://okcfox.com/news/local/911-call-reports-shooting-woman-killed-man-detained-for-questioning-in-okc",
      "source": "okcfox.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://okcfox.com/news/local/police-identify-victim-suspect-in-deadly-southwest-oklahoma-city-shooting",
+     "source": "okcfox.com"
     }
    ],
    "posts": [
     {
      "text": "Woman shot dead at Oklahoma City, Oklahoma home with two children inside\n\nPolice took a man into custody, FOX 25 reported Dec 29.\n\nDec 29, 2026",
      "posted_at": "2026-12-30T23:37:00-05:00"
+    },
+    {
+     "text": "Update: Murder arrest in Oklahoma City, Oklahoma woman's death\n\nAs of Dec 30, a suspect was arrested on a murder complaint in a woman's shooting death.\n\nDec 29, 2026",
+     "posted_at": "2027-01-01T06:07:00-05:00"
     }
    ]
   },
@@ -53,6 +206,31 @@
   },
   {
    "date": "2026-12-29",
+   "city": "Hammond",
+   "state": "IN",
+   "state_name": "Indiana",
+   "lat": 41.5834,
+   "lng": -87.5,
+   "title": "Man shot dead at Hammond, Indiana liquor store",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.cbsnews.com/chicago/news/1-person-apprehended-shooting-leaves-man-dead-hammond-indiana/",
+     "source": "cbsnews.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead at Hammond, Indiana liquor store\n\nA 33-year-old man was killed. As of Dec 30, a suspect was charged with murder.\n\nDec 29, 2026",
+     "posted_at": "2026-12-31T20:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
    "city": "Orange County",
    "state": "FL",
    "state_name": "Florida",
@@ -77,6 +255,56 @@
    ]
   },
   {
+   "date": "2026-12-29",
+   "city": "Manatee County",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 27.4,
+   "lng": -82.52,
+   "title": "Woman critically hurt in apparently targeted Florida shooting",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.mysuncoast.com/2026/12/29/woman-seriously-injured-manatee-county-apartment-complex-shooting/",
+     "source": "mysuncoast.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Woman critically hurt in apparently targeted Florida shooting\n\nShe was shot outside her home. As of Dec 29, deputies sought a suspect.\n\nSouth Manatee County, Florida\nDec 29, 2026",
+     "posted_at": "2027-01-01T08:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "city": "Jonesboro",
+   "state": "AR",
+   "state_name": "Arkansas",
+   "lat": 35.8423,
+   "lng": -90.7043,
+   "title": "Teen shot dead inside home in Jonesboro, Arkansas",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://jonesbororightnow.com/news/268862-16-year-old-dead-after-westwood-drive-shooting-jpd-investigating-as-homicide/",
+     "source": "jonesbororightnow.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Teen shot dead inside home in Jonesboro, Arkansas\n\nAs of Dec 30, police were investigating the death as a homicide.\n\nDec 29, 2026",
+     "posted_at": "2027-01-01T02:07:00-05:00"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "city": "Lincoln",
    "state": "NE",
@@ -92,12 +320,21 @@
      "label": "Article",
      "url": "https://www.klkntv.com/lincoln-police-investigate-homicide-after-body-found-in-residence/",
      "source": "klkntv.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.knopnews2.com/2026/12/30/bond-denied-man-arrested-connection-with-bellevue-lincoln-shooting-deaths/",
+     "source": "knopnews2.com"
     }
    ],
    "posts": [
     {
      "text": "Body found in Lincoln, Nebraska apartment; police probe homicide\n\nAs of Dec 28, police had not named the victim.\n\nDec 28, 2026",
      "posted_at": "2026-12-29T16:07:00-05:00"
+    },
+    {
+     "text": "Update: Suspect named in Lincoln, Nebraska woman's death\n\nAs of Dec 30, police suspected a man in the woman's death. He's charged in his father's Bellevue death.\n\nDec 28, 2026",
+     "posted_at": "2027-01-01T05:07:00-05:00"
     }
    ]
   },
@@ -345,6 +582,31 @@
    ]
   },
   {
+   "date": "2026-12-28",
+   "city": "Eatonville",
+   "state": "FL",
+   "state_name": "Florida",
+   "lat": 28.615,
+   "lng": -81.381,
+   "title": "Man shot dead in Florida town",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.clickorlando.com/news/local/2026/12/29/1-dead-after-shooting-in-eatonville-police-say/",
+     "source": "clickorlando.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead in Florida town\n\nA 27-year-old man was killed. As of Dec 29, police had released no further information.\n\nEatonville, Florida\nDec 28, 2026",
+     "posted_at": "2026-12-31T09:07:00-05:00"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "city": "Midvale",
    "state": "UT",
@@ -430,6 +692,31 @@
   },
   {
    "date": "2026-12-27",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 35.4676,
+   "lng": -97.5164,
+   "title": "Arrest after two shot outside Oklahoma City, Oklahoma nightclub",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.koco.com/article/oklahoma-city-shooting-outside-nightclub-oak-room-arrest/74818150",
+     "source": "koco.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Arrest after two shot outside Oklahoma City, Oklahoma nightclub\n\nAs of Dec 30, the suspect was booked on two assault counts and the victims were expected to be okay.\n\nDec 27, 2026",
+     "posted_at": "2027-01-01T03:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
    "city": "Fargo",
    "state": "ND",
    "state_name": "North Dakota",
@@ -444,12 +731,21 @@
      "label": "Article",
      "url": "https://www.valleynewslive.com/2026/12/28/fargo-man-arrested-manslaughter/",
      "source": "valleynewslive.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.valleynewslive.com/2026/12/30/fargo-man-charged-with-murder-after-fatal-apartment-altercation/",
+     "source": "valleynewslive.com"
     }
    ],
    "posts": [
     {
      "text": "Man dead after physical altercation at Fargo, North Dakota apartment\n\nAs of Dec 27, a suspect was arrested for manslaughter; cause of death was not yet determined.\n\nDec 27, 2026",
      "posted_at": "2026-12-29T23:07:00-05:00"
+    },
+    {
+     "text": "Update: Murder charge in Fargo, North Dakota apartment death\n\nAs of Dec 30, a suspect was charged with murder in a man's death. Bond was $1M.\n\nDec 27, 2026",
+     "posted_at": "2027-01-01T04:07:00-05:00"
     }
    ]
   },
@@ -475,6 +771,31 @@
     {
      "text": "Mississippi man, 26, dies after being shot multiple times\n\nA man was killed. As of Dec 27, no suspect information had been released.\n\nGreenville, Mississippi\nDec 27, 2026",
      "posted_at": "2026-12-29T22:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "city": "University City",
+   "state": "MO",
+   "state_name": "Missouri",
+   "lat": 38.656,
+   "lng": -90.309,
+   "title": "Man shot dead after argument outside Missouri home",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.firstalert4.com/2026/12/27/university-city-police-respond-possible-shooting/",
+     "source": "firstalert4.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead after argument outside Missouri home\n\nOne person was killed. As of Dec 28, a suspect was charged with second-degree murder.\n\nUniversity City, Missouri\nDec 27, 2026",
+     "posted_at": "2026-12-31T11:07:00-05:00"
     }
    ]
   },
@@ -669,12 +990,21 @@
      "label": "Article",
      "url": "https://www.fox13news.com/news/man-dies-shooting-manatee-county-bar-bradenton",
      "source": "fox13news.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.mysuncoast.com/2026/12/30/man-arrested-murder-charge-shooting-outside-bradenton-area-bar/",
+     "source": "mysuncoast.com"
     }
    ],
    "posts": [
     {
      "text": "Man fatally shot in Florida bar parking lot\n\nThe victim was 35. As of Dec 27, no suspect had been named.\n\nNear Bradenton, Florida\nDec 27, 2026",
      "posted_at": "2026-12-30T05:07:00-05:00"
+    },
+    {
+     "text": "Update: Murder arrest in deadly shooting outside Florida bar\n\nAs of Dec 30, a suspect was held on a second-degree murder charge in a man's death.\n\nNear Bradenton, Florida\nDec 27, 2026",
+     "posted_at": "2027-01-01T01:07:00-05:00"
     }
    ]
   },
@@ -730,6 +1060,31 @@
   },
   {
    "date": "2026-12-26",
+   "city": "Manning",
+   "state": "SC",
+   "state_name": "South Carolina",
+   "lat": 33.695,
+   "lng": -80.211,
+   "title": "Man shot multiple times, killed in South Carolina",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.theitem.com/stories/orangeburg-man-26-fatally-shot-in-manning,449814",
+     "source": "theitem.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot multiple times, killed in South Carolina\n\nA 26-year-old man died. As of Dec 27, the sheriff and SLED were investigating.\n\nManning, South Carolina\nDec 26, 2026",
+     "posted_at": "2026-12-31T13:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
    "city": "Tunica",
    "state": "MS",
    "state_name": "Mississippi",
@@ -769,12 +1124,21 @@
      "label": "Article",
      "url": "https://www.actionnews5.com/2026/12/26/one-dead-after-shooting-outside-tunica-bar/",
      "source": "actionnews5.com"
+    },
+    {
+     "label": "Article",
+     "url": "https://desotocountynews.com/desoto-county-news/tunica-man-charged-with-first-degree-murder-in-horn-lake-mans-shooting-death-bond-set-at-1-001-million",
+     "source": "desotocountynews.com"
     }
    ],
    "posts": [
     {
      "text": "Man fatally shot outside Mississippi bar\n\nA 31-year-old man was killed. As of Dec 26, a 31-year-old man was wanted for questioning.\n\nTunica County, Mississippi\nDec 26, 2026",
      "posted_at": "2026-12-30T11:37:00-05:00"
+    },
+    {
+     "text": "Update: Murder charge in Mississippi bar shooting\n\nAs of Dec 30, a suspect was charged.\n\nRobinsonville, Mississippi\nDec 26, 2026",
+     "posted_at": "2026-12-31T21:07:00-05:00"
     }
    ]
   },
@@ -1179,6 +1543,31 @@
    ]
   },
   {
+   "date": "2026-12-26",
+   "city": "Jacksonville",
+   "state": "AR",
+   "state_name": "Arkansas",
+   "lat": 34.866,
+   "lng": -92.11,
+   "title": "Young Arkansan shot dead; three suspects charged",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://katv.com/news/local/jacksonville-police-arrest-three-suspects-in-connection-with-killing-of-18-year-old",
+     "source": "katv.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Young Arkansan shot dead; three suspects charged\n\nAn 18-year-old died. As of Dec 27, a 21-year-old was charged with second-degree murder.\n\nJacksonville, Arkansas\nDec 26, 2026",
+     "posted_at": "2026-12-31T12:07:00-05:00"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "city": "Charleston",
    "state": "WV",
@@ -1300,6 +1689,31 @@
     {
      "text": "South Carolina woman shot dead on Christmas morning; husband charged\n\nA 36-year-old woman was killed. As of Dec 25, a 40-year-old man was charged with murder.\n\nGreenville, South Carolina\nDec 25, 2026",
      "posted_at": "2026-12-30T16:37:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "city": "Pittsburg County",
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "lat": 34.92,
+   "lng": -95.75,
+   "title": "Christmas Day shooting leaves man dead on Oklahoma road",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.newson6.com/crime/pittsburg-county-deputies-investigate-christmas-day-deadly-shooting",
+     "source": "newson6.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Christmas Day shooting leaves man dead on Oklahoma road\n\nDeputies say the two men knew each other. As of Dec 29, no arrests had been made.\n\nPittsburg County, Oklahoma\nDec 25, 2026",
+     "posted_at": "2027-01-01T07:07:00-05:00"
     }
    ]
   },
@@ -1774,6 +2188,31 @@
   },
   {
    "date": "2026-12-24",
+   "city": "New Orleans",
+   "state": "LA",
+   "state_name": "Louisiana",
+   "lat": 29.951,
+   "lng": -90.072,
+   "title": "Man shot dead on Christmas Eve in New Orleans, Louisiana",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.yahoo.com/news/articles/coroner-ids-man-killed-christmas-174700709.html",
+     "source": "yahoo.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man shot dead on Christmas Eve in New Orleans, Louisiana\n\nA 43-year-old man was killed. As of Dec 28, police had released no suspect information.\n\nDec 24, 2026",
+     "posted_at": "2026-12-31T14:07:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
    "city": "Lafayette",
    "state": "LA",
    "state_name": "Louisiana",
@@ -2084,12 +2523,21 @@
      "label": "Article",
      "url": "https://www.supertalk.fm/another-suspect-arrested-in-fatal-shooting-of-hattiesburg-high-school-senior/",
      "source": "supertalk.fm"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.wdam.com/2026/12/30/more-than-4-million-bond-set-third-suspect-deadly-miller-street-shooting/",
+     "source": "wdam.com"
     }
    ],
    "posts": [
     {
      "text": "High school senior killed in Mississippi shooting; second suspect arrested\n\nThe student was killed. As of Dec 28, a second man was charged with murder.\n\nHattiesburg, Mississippi\nDec 23, 2026",
      "posted_at": "2026-12-30T00:37:00-05:00"
+    },
+    {
+     "text": "Update: Third suspect held in Mississippi high school senior's killing\n\nAs of Dec 30, a third suspect had a $4.15M bond on charges including murder.\n\nHattiesburg, Mississippi\nDec 23, 2026",
+     "posted_at": "2026-12-31T22:07:00-05:00"
     }
    ]
   },
@@ -2140,6 +2588,31 @@
     {
      "text": "Young man fatally shot in Jacksonville, Florida\n\nHe was in his early 20s. As of Dec 24, no suspect information had been released.\n\nDec 23, 2026",
      "posted_at": "2026-12-30T19:37:00-05:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "city": "Darlington County",
+   "state": "SC",
+   "state_name": "South Carolina",
+   "lat": 34.33,
+   "lng": -79.96,
+   "title": "Man killed in South Carolina road shooting; suspect charged",
+   "summary": "",
+   "motive": "",
+   "categories": [],
+   "sources": [
+    {
+     "label": "Article",
+     "url": "https://www.wmbfnews.com/2026/12/31/suspect-arrested-deadly-darlington-shooting/",
+     "source": "wmbfnews.com"
+    }
+   ],
+   "posts": [
+    {
+     "text": "Man killed in South Carolina road shooting; suspect charged\n\nA 30-year-old man died. A suspect is charged with murder, WMBF reported Dec 30.\n\nDarlington County, South Carolina\nDec 22, 2026",
+     "posted_at": "2026-12-31T17:07:00-05:00"
     }
    ]
   },
@@ -2805,9 +3278,19 @@
      "source": "Mississippi News Group",
      "label": "Homicide tip request",
      "url": "https://msnewsgroup.com/crime/moss-point-police-investigate-fatal-shooting-crime-stoppers-seeks-tips/"
+    },
+    {
+     "label": "Article",
+     "url": "https://www.wlox.com/2026/12/28/third-suspect-moss-point-deadly-shooting-turns-himself-police-say/",
+     "source": "wlox.com"
     }
    ],
-   "posts": []
+   "posts": [
+    {
+     "text": "Third suspect surrenders in deadly Mississippi shooting\n\nOne person was killed. A third suspect turned himself in on a capital murder warrant, WLOX reported Dec 28.\n\nMoss Point, Mississippi\nDec 16, 2026",
+     "posted_at": "2026-12-31T10:07:00-05:00"
+    }
+   ]
   },
   {
    "date": "2026-12-16",
